@@ -12,11 +12,11 @@ Turn the platform back and it scoops them up; turn it fast and it flings them.
 
 ## Install
 
-Download `app.mrlunev.sand_tilt.tgz` from the [latest release](https://github.com/mrlunev/busybar-sand-tilt/releases/latest)
-and install it on a bar connected over USB:
+Download `app.mrlunev.sand_tilt-<version>.tgz` from the
+[latest release](https://github.com/mrlunev/busybar-sand-tilt/releases/latest) and install it on a bar connected over USB:
 
 ```bash
-npx -p @busy-app/cli busy-cli app install app.mrlunev.sand_tilt.tgz
+npx -p @busy-app/cli busy-cli app install app.mrlunev.sand_tilt-0.1.0.tgz
 ```
 
 Over Wi-Fi add `--addr <bar address>`, and `--password <password>` if the bar has one. The app needs firmware 1.4.1 or
@@ -169,7 +169,7 @@ npm run rasters    # after changing the platform's geometry
 ```
 
 Releases are built by GitHub Actions: a tag equal to the version in `src/appmeta/manifest.json` attaches
-`app.mrlunev.sand_tilt.tgz` to the release.
+`app.mrlunev.sand_tilt-<version>.tgz` to the release.
 
 ## License
 
