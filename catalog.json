@@ -1,0 +1,14 @@
+{
+  "category": "games",
+  "short_description": "Colored sand on a platform you tilt up to 90° with the wheel: it bounces, pours off and gets scooped back up.",
+  "description": "Drop grains of colored sand with **Start** and tilt the platform with the **Scroll Wheel**, up to 90° each way. Every grain is a rigid body: it falls, bounces, knocks its neighbours aside, rolls down the platform and pours off its ends onto the bottom of the screen. Turn the platform back and it scoops the sand up again; turn it fast and it flings it.\n\n**Controls:** Scroll Wheel tilts the platform, 10° a click; Start drops a grain, hold it to pour; OK clears the screen; Back quits.\n\nA testbed for physics on the BUSY Bar: the source and the measured speed-ups are in the repository.",
+  "changelog": "First version.",
+  "screenshots": [
+    "screenshots/front-2.png",
+    "screenshots/front-3.png",
+    "screenshots/front-1.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png"
+  ]
+}

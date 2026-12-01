@@ -1,0 +1,30 @@
+{
+  "name": "busybar-sand-tilt",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Colored sand on a tilting platform: drop grains with Start, tilt with the wheel",
+  "author": "mrlunev",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc",
+    "build": "busy-cli build",
+    "app:install": "busy-cli app install",
+    "app:uninstall": "busy-cli app uninstall",
+    "app:run": "busy-cli app run",
+    "app:stop": "busy-cli app stop",
+    "test": "node --test test/*.test.ts",
+    "bench": "node tools/bench.mjs",
+    "rasters": "node tools/make-rasters.mjs"
+  },
+  "engines": {
+    "node": ">=24 <26"
+  },
+  "devDependencies": {
+    "@busy-app/cli": "^0.6.0",
+    "typescript": "~6.0.3",
+    "vite": "8.1.4"
+  },
+  "dependencies": {
+    "@busy-app/busy-lib": "^0.21.1"
+  }
+}
